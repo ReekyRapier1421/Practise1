@@ -7,7 +7,7 @@ public class Exception3 {
         Scanner scanner=new Scanner(System.in);
         System.out.print("Enter an integer ");
         try {
-            // Qwerty и 1.2 вызывают NumberFormatException, 0 — ArithmeticException, 1 даёт 2.
+            // Qwerty и 1.2 вызывают NumberFormatException, 0 вызывает ArithmeticException, 1 даёт 2.
             int divisor=Integer.parseInt(scanner.next());
             System.out.println(2 / divisor);
         } catch (Exception e) {

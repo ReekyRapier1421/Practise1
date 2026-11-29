@@ -24,7 +24,7 @@ public class LabClassUI {
                     }
                 }
                 case "2"->{
-                    System.out.println("Введите ФИО");
+                    System.out.println("введите ФИО");
                     if (!input.hasNextLine()) {
                         return;
                     }

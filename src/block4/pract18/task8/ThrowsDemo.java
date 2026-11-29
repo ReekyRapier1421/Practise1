@@ -17,7 +17,7 @@ public class ThrowsDemo {
     public void getKey() {
         Scanner scanner=new Scanner(System.in);
         while (true) {
-            System.out.println("Введите ключ");
+            System.out.println("введите ключ");
             if (!scanner.hasNextLine()) {
                 return;
             }

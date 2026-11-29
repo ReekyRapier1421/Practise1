@@ -21,7 +21,7 @@ public class ThrowsDemo {
 
     public void getKey() throws Exception {
         Scanner scanner=new Scanner(System.in);
-        System.out.println("Введите ключ");
+        System.out.println("введите ключ");
         printDetails(scanner.nextLine());
     }
 }

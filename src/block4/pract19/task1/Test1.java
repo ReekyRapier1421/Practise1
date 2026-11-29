@@ -5,9 +5,9 @@ import java.util.Scanner;
 public class Test1 {
     public static void main(String[] args) throws Exception {
         Scanner scanner=new Scanner(System.in);
-        System.out.println("Введите ФИО");
+        System.out.println("введите ФИО");
         String name=scanner.nextLine();
-        System.out.println("Введите ИНН");
+        System.out.println("введите ИНН");
         try {
             new Checkout().placeOrder(name, scanner.nextLine().strip());
         } catch (InvalidInnException e) {
