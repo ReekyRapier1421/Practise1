@@ -12,7 +12,7 @@ public class LabClassUI {
     public void run() {
         Scanner input=new Scanner(System.in);
         while (true) {
-            System.out.println("1 — сортировка по среднему баллу, 2 — поиск по ФИО, 0 — выход");
+            System.out.println("1 сортировка по среднему баллу, 2 поиск по ФИО, 0 выход");
             if (!input.hasNextLine()) {
                 return;
             }
