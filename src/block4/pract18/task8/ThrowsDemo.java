@@ -7,7 +7,7 @@ public class ThrowsDemo {
         if (key.isEmpty()) {
             throw new Exception("Key set to empty string");
         }
-        return "data for " + key;
+        return "data for "+key;
     }
 
     public void printDetails(String key) throws Exception {
@@ -15,7 +15,7 @@ public class ThrowsDemo {
     }
 
     public void getKey() {
-        Scanner scanner = new Scanner(System.in);
+        Scanner scanner=new Scanner(System.in);
         while (true) {
             System.out.println("Введите ключ");
             if (!scanner.hasNextLine()) {

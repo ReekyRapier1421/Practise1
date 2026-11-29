@@ -7,7 +7,7 @@ public class LabClass {
     private final StudentInfo[] students;
 
     public LabClass(StudentInfo... students) {
-        this.students = students.clone();
+        this.students=students.clone();
     }
 
     public StudentInfo find(String name) throws StudentNotFoundException {
@@ -19,7 +19,7 @@ public class LabClass {
                 return student;
             }
         }
-        throw new StudentNotFoundException("Студент не найден: " + name);
+        throw new StudentNotFoundException("Студент не найден: "+name);
     }
 
     public StudentInfo[] sortByGpa() {

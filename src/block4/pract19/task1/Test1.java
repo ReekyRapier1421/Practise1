@@ -4,9 +4,9 @@ import java.util.Scanner;
 
 public class Test1 {
     public static void main(String[] args) throws Exception {
-        Scanner scanner = new Scanner(System.in);
+        Scanner scanner=new Scanner(System.in);
         System.out.println("Введите ФИО");
-        String name = scanner.nextLine();
+        String name=scanner.nextLine();
         System.out.println("Введите ИНН");
         try {
             new Checkout().placeOrder(name, scanner.nextLine().strip());

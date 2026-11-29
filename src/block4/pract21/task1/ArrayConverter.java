@@ -5,7 +5,7 @@ import java.util.Arrays;
 import java.util.List;
 
 public class ArrayConverter {
-    public static <T> List<T> toList(T[] array) {
+    public static<T>List<T>toList(T[] array) {
         return new ArrayList<>(Arrays.asList(array));
     }
 }

@@ -1,14 +1,14 @@
 package block4.pract20.task2;
 
-public class Triple<T, V, K> {
+public class Triple<T, V, K>{
     private final T first;
     private final V second;
     private final K third;
 
     public Triple(T first, V second, K third) {
-        this.first = first;
-        this.second = second;
-        this.third = third;
+        this.first=first;
+        this.second=second;
+        this.third=third;
     }
 
     public T getFirst() {

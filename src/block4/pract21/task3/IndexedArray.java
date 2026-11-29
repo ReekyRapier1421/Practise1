@@ -3,7 +3,7 @@ package block4.pract21.task3;
 import block4.pract21.task2.ArrayStorage;
 import java.lang.reflect.Array;
 
-public class IndexedArray<A> extends ArrayStorage<A> {
+public class IndexedArray<A>extends ArrayStorage<A>{
     public IndexedArray(A array) {
         super(array);
     }

@@ -2,10 +2,10 @@ package block4.pract18.task6;
 
 public class ThrowsDemo {
     public String getDetails(String key) {
-        if (key == null) {
+        if (key==null) {
             throw new NullPointerException("null key in getDetails");
         }
-        return "data for " + key;
+        return "data for "+key;
     }
 
     public void printMessage(String key) {
