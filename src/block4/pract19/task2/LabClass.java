@@ -19,7 +19,7 @@ public class LabClass {
                 return student;
             }
         }
-        throw new StudentNotFoundException("Студент не найден: "+name);
+        throw new StudentNotFoundException("Студент не найден "+name);
     }
 
     public StudentInfo[] sortByGpa() {

@@ -34,7 +34,7 @@ public class LabClassUI {
                         System.out.println(e.getMessage());
                     }
                 }
-                default->System.out.println("Неизвестная команда");
+                default->System.out.println("команды нет");
             }
         }
     }
