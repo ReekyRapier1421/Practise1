@@ -9,7 +9,7 @@ public class Matrix<T extends Number>{
 
     public Matrix(T[][] values) {
         if (values.length==0 || values[0].length==0) {
-            throw new IllegalArgumentException("Матрица пуста");
+            throw new IllegalArgumentException("Матрица пустая");
         }
         rows=values.length;
         columns=values[0].length;
