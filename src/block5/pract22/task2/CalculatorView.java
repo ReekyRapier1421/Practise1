@@ -11,7 +11,7 @@ public class CalculatorView extends JPanel {
 
     public CalculatorView() {
         super(new BorderLayout(6, 6));
-        add(new JLabel("выражение в ОПН, например 2 3 +"), BorderLayout.NORTH);
+        add(new JLabel("Напишите выражение"), BorderLayout.NORTH);
         add(expression, BorderLayout.CENTER);
         add(calculate, BorderLayout.EAST);
         add(result, BorderLayout.SOUTH);
