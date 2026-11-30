@@ -12,7 +12,7 @@ public class Test3 {
         for (String invalid : new String[]{null, "", "1 2 + *", "3 0 /", "1 2", "abc", "NaN"}) {
             try {
                 calculator.calculate(invalid);
-                throw new AssertionError("ожидалась ошибка: "+invalid);
+                throw new AssertionError("ожидалась ошибка"+invalid);
             } catch (IllegalArgumentException expected) {
                 System.out.println(expected.getMessage());
             }

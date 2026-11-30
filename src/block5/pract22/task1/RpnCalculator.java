@@ -25,6 +25,8 @@ public class RpnCalculator {
                     case "*"->left * right;
                     default->left / right;
                 };
+
+
                 stack.push(finite(result));
             } else {
                 try {
